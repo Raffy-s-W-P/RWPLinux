@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Explore RWP Linux, a project for custom Linux distributions, and find future ISO and IMG downloads.">
+<title>RWP Linux — Linux, your way.</title>
+<style>
+:root{--bg:#091116;--surface:#101b22;--surface2:#14242b;--line:#26383e;--text:#eef6f4;--muted:#a6b8bc;--accent:#8ce5cd;--accent2:#8bb5c9;--radius:18px;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:102px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:disabled{cursor:default;opacity:.5}.wrap{max-width:var(--max);margin:auto;padding:0 28px}.nav{position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff0d;background:#091116ea;backdrop-filter:blur(16px)}.nav-inner{height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}.wordmark{display:flex;align-items:center;gap:12px;white-space:nowrap;letter-spacing:-.05em;font-size:21px;font-weight:780}.mark{width:37px;height:37px;display:grid;place-items:center;background:var(--accent);color:#092a22;border-radius:10px;font-size:17px;font-weight:900;letter-spacing:-.12em}.wordmark span:last-child{letter-spacing:-.04em}.nav-links{display:flex;gap:30px;align-items:center;color:var(--muted);font-size:15px;font-weight:600}.nav-links a:hover{color:var(--text)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;gap:8px;border:1px solid var(--line);border-radius:11px;color:var(--text);background:var(--surface);text-align:center;font-size:15px;font-weight:700;transition:background .18s,transform .18s,border .18s}.btn:hover{border-color:var(--accent);transform:translateY(-1px)}.btn.primary{background:var(--accent);border-color:var(--accent);color:#092a22}.btn.primary:hover{background:#b4f3e2}.btn.ghost{background:#0b141cc9;border-color:#78999b70}.btn.small{min-height:38px;padding:7px 12px;font-size:14px}.hero{position:relative;min-height:570px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 75% 20%,#748c9a50 0%,transparent 55%),linear-gradient(125deg,#101f2a,#203d50 65%,#0b1720);isolation:isolate}.hero:before{content:"";position:absolute;inset:0;z-index:-2;background-image:var(--hero-image,none);background-size:cover;background-position:center 55%;opacity:.94}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#081319f2 0%,#0a1a24d9 35%,#0b182c50 74%),linear-gradient(0deg,#091116 0%,transparent 30%);z-index:-1}.hero .wrap{width:100%;padding-top:84px;padding-bottom:100px}.hero-copy{max-width:700px}.eyebrow{color:var(--accent);font-weight:750;font-size:14px;letter-spacing:.13em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin:0 0 16px}.eyebrow:before{content:"";width:20px;height:2px;background:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:clamp(3.35rem,7.2vw,6.8rem);line-height:.98;font-weight:790;letter-spacing:-.075em;max-width:760px}h1 em{font-style:normal;color:var(--accent)}.hero p.lead{font-size:clamp(1.05rem,2vw,1.25rem);max-width:550px;margin-top:27px;color:#d0dede}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.hero-note{margin-top:24px;color:#b1c6c7;font-size:14px}.section{padding:80px 0}.section + .section{border-top:1px solid #ffffff0b}.section-head{display:flex;justify-content:space-between;align-items:end;gap:26px;margin-bottom:32px}.section-head>div:first-child{max-width:690px}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.13;letter-spacing:-.05em;font-weight:750}.section-head p,.section-copy{margin-top:13px;color:var(--muted);max-width:690px}.status-note{display:inline-flex;align-items:center;gap:9px;color:var(--muted);font-size:14px;white-space:nowrap}.status-dot{height:8px;width:8px;border-radius:50%;background:#dfc380;flex:none}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.edition{padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(150deg,#142228,#0e181f);display:flex;flex-direction:column;gap:16px;min-height:250px;transition:border-color .18s,transform .18s}.edition:hover{border-color:#78a79e;transform:translateY(-3px)}.edition-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.edition-mark{height:47px;width:47px;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--color),white 16%);border-radius:13px;color:var(--color);background:color-mix(in srgb,var(--color) 13%,#0d171d);font-size:19px;font-weight:790;letter-spacing:-.045em}.tag{border:1px solid var(--line);padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}.tag.prototype{background:#18352c;border-color:#345d4f;color:#a6e9ce}.tag.available{background:#204336;border-color:#346855;color:#ace4c5}.edition h3{font-size:22px;letter-spacing:-.04em;line-height:1.25}.edition p{color:var(--muted);font-size:15px;flex:1}.edition-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:13px;border-top:1px solid #ffffff0b}.package{display:flex;gap:6px;align-items:center;color:var(--accent2);font:13px ui-monospace,SFMono-Regular,Consolas,monospace}.linkbtn{border:0;background:none;color:var(--accent);font-weight:710;font-size:14px;padding:4px 0;text-align:right}.linkbtn:hover{text-decoration:underline}.show-more{display:flex;justify-content:center;margin-top:27px}.filterbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:23px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:14px;color:var(--muted);font-weight:650}input,select{background:#0b171d;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 13px;min-height:44px;min-width:0}input::placeholder{color:#7f969a}select{max-width:100%;cursor:pointer}.filterbar select{min-width:200px}.filterbar input{flex:1;min-width:200px}.downloads{background:#0c171c}.download-panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}.empty{padding:48px 25px;text-align:center;display:grid;justify-items:center;gap:13px}.empty .disc{display:grid;place-items:center;width:58px;height:58px;border:1px solid #385b5a;background:#132c30;border-radius:50%;color:var(--accent);font-size:24px;font-weight:700}.empty h3{font-size:22px}.empty p{color:var(--muted);max-width:530px;font-size:15px}.release{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:20px;align-items:center;padding:24px;border-bottom:1px solid var(--line)}.release:last-child{border-bottom:0}.release h3{font-size:20px;letter-spacing:-.035em}.release p{font-size:14px;color:var(--muted);margin-top:4px}.release strong{display:block;font-size:15px}.release .release-meta{display:flex;flex-direction:column;gap:4px}.release-meta small{color:var(--muted);font-size:13px}.release-actions{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.hash-btn{padding:0;border:0;background:transparent;color:var(--muted);font-size:13px;text-decoration:underline}.download-hint{margin-top:16px;color:var(--muted);font-size:14px}.architecture{display:grid;grid-template-columns:1.07fr .93fr;gap:20px;align-items:stretch}.architecture .story{padding:32px;background:linear-gradient(130deg,#14282b,#101d24);border-radius:var(--radius);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:12px}.story p{color:var(--muted)}.codebox{border:1px solid var(--line);border-radius:var(--radius);background:#080e13;padding:24px;min-width:0;display:grid;gap:12px;align-content:center}.codebox header{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px}.codebox code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--accent);font:15px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace}.codebox .comment{color:#829496}.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}.roadmap article{border-top:1px solid #375052;padding:20px 2px 0}.roadmap h3{font-size:17px;margin-bottom:5px}.roadmap p{font-size:14px;color:var(--muted)}.roadmap .step{color:var(--accent);font-size:13px;font-weight:700;margin-bottom:7px}.footer{border-top:1px solid var(--line);padding:32px 0 38px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:14px}.footer-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--accent)}.footer .wordmark{color:var(--text)}.footer .mark{width:30px;height:30px;font-size:14px}.footer small{display:block;margin-top:8px;color:var(--muted)}.editor-link{background:none;border:0;color:var(--muted);font-size:14px;padding:0;text-decoration:underline}.editor-link:hover{color:var(--accent)}dialog{width:min(720px,calc(100% - 24px));max-height:90vh;background:#122229;color:var(--text);border:1px solid #41605f;border-radius:20px;box-shadow:0 20px 100px #000b;padding:24px;overflow:auto}dialog::backdrop{background:#04090cd9;backdrop-filter:blur(5px)}.dialog-head{display:flex;justify-content:space-between;gap:15px;align-items:center}.dialog-head h2{font-size:25px;letter-spacing:-.04em}.close{font-size:25px;color:var(--muted);background:none;border:0;padding:1px 6px}.dialog-copy{font-size:15px;color:var(--muted);margin:10px 0 20px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-grid .wide{grid-column:span 2}.editor-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}.editor-list{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}.editor-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.editor-row p{font-size:13px;color:var(--muted);overflow-wrap:anywhere}.editor-row div:first-child{min-width:0}.editor-row .small{flex:none}.alert{font-size:14px;color:#f4c88b;margin-top:12px;min-height:1.4em}.mobile-only{display:none}.hidden{display:none!important}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:520px}.hero:after{background:linear-gradient(90deg,#081319ef 0%,#0a1a24a8 62%,#09111645),linear-gradient(0deg,#091116,transparent 30%)}.architecture{grid-template-columns:1fr}.roadmap{grid-template-columns:repeat(2,1fr)}.release{grid-template-columns:1.2fr 1fr}.release-actions{align-items:flex-start}.nav-links{gap:15px}.section{padding:60px 0}}
+@media(max-width:560px){.wrap{padding:0 18px}.nav-inner{height:66px;gap:10px}.nav-links{display:none}.nav .btn{font-size:13px;padding:8px 12px;min-height:38px}.wordmark{font-size:20px;gap:9px}.mark{width:32px;height:32px}.hero{min-height:530px}.hero .wrap{padding-top:56px;padding-bottom:65px}.hero h1{font-size:3.75rem}.hero-copy{max-width:100%}.hero:after{background:linear-gradient(90deg,#081319e3,#08131989),linear-gradient(0deg,#091116,transparent 30%)}.section-head{align-items:start;flex-direction:column;gap:14px}.grid{grid-template-columns:1fr}.edition{min-height:220px}.filterbar>*{width:100%;min-width:0!important}.roadmap{grid-template-columns:1fr 1fr}.release{grid-template-columns:1fr;gap:12px;padding:20px}.release-actions .btn{width:100%}.architecture .story,.codebox{padding:23px}.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:span 1}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{gap:15px}.section{padding:49px 0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.hero{min-height:510px;background:#0b141a;border-bottom:1px solid #26383e}
+.hero:before{display:block;background-image:linear-gradient(90deg,#9cecd50b 1px,transparent 1px),linear-gradient(#9cecd50b 1px,transparent 1px);background-size:48px 48px;background-position:0 0;opacity:.85}
+.hero:after{background:radial-gradient(ellipse at 82% 32%,#2d6d5b42,transparent 54%),linear-gradient(90deg,#091116 0%,#091116cd 45%,transparent 100%),linear-gradient(0deg,#091116,transparent 38%)}
+.hero-inner{display:grid;grid-template-columns:1.28fr .72fr;align-items:center;gap:46px}
+.hero h1{font-size:clamp(3.35rem,7.2vw,6.4rem)}
+.version-card{border:1px solid #42625f;border-radius:22px;background:linear-gradient(145deg,#19312f,#101e25 70%);padding:33px 30px;box-shadow:0 18px 65px #0005;min-width:0}
+.version-label{font-size:13px;font-weight:750;color:#a6c5c6;letter-spacing:.13em}
+.version-number{font-variant-numeric:tabular-nums;font-size:clamp(3.1rem,6.5vw,5.1rem);font-weight:770;letter-spacing:-.08em;line-height:1.1;margin:13px 0 4px;color:#eef6f4}
+.version-number span{color:var(--accent)}
+.version-title{font-size:20px;font-weight:700;color:var(--accent)}
+.version-rule{height:1px;background:#41605f;margin:24px 0 18px}
+.version-card p{color:var(--muted);font-size:15px;margin-bottom:15px}
+.version-card .linkbtn{display:inline-block;text-align:left}
+.wallpaper-note{margin-top:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:20px 24px}
+.wallpaper-note h3{font-size:18px;margin-bottom:5px}.wallpaper-note p{font-size:15px;color:var(--muted)}
+@media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:30px}.version-card{max-width:500px}.hero .wrap{padding-top:65px;padding-bottom:65px}.hero h1{font-size:clamp(3.6rem,10vw,6.7rem)}}
+@media(max-width:560px){.hero .wrap{padding-top:45px;padding-bottom:45px}.hero h1{font-size:3.85rem}.version-card{padding:24px}.version-number{font-size:3.6rem}.hero-inner{gap:26px}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="wordmark" href="#accueil" aria-label="RWP Linux, home"><span class="mark">R</span><span>RWP Linux</span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#editions">Editions</a><a href="#telechargements">Downloads</a><a href="#projet">Project</a></nav>
+    <a class="btn primary" href="#telechargements">ISO / IMG images</a>
+  </div>
+</header>
+<main id="accueil">
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <h1>Linux,<br>your <em>way.</em></h1>
+      <p class="lead">RWP Linux is a project for a custom Linux desktop experience and Linux distributions. One identity, multiple possible bases.</p>
+      <div class="actions"><a class="btn primary" href="#editions">Explore editions</a><a class="btn ghost" href="#telechargements">View downloads</a></div>
+      <p class="hero-note">An independent project by Raffy</p>
+    </div>
+    <aside class="version-card" aria-label="Current RWP Linux version">
+      <span class="version-label">CURRENT PROJECT VERSION</span>
+      <div class="version-number">1.0.<span>2</span></div>
+      <div class="version-title">RWP Linux 1</div>
+      <div class="version-rule"></div>
+      <p>In development. Public installation images have not been released yet.</p>
+      <a class="linkbtn" href="#telechargements">Release downloads</a>
+    </aside>
+  </div>
+</section>
+<section class="section" id="editions">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Choose your base.</h2><p>Explore the Linux families that could power RWP. Debian and Ubuntu prototypes already exist; the other bases are still being considered.</p></div><div class="status-note"><span class="status-dot"></span>Compatibility not guaranteed</div></div>
+    <div class="filterbar"><input id="edition-search" type="search" placeholder="Search distributions…" aria-label="Search distributions"><select id="edition-family" aria-label="Filter by family"><option value="all">All families</option><option value="debian">Debian / Ubuntu</option><option value="rpm">Fedora / Red Hat / SUSE</option><option value="arch">Arch</option><option value="independent">Other families</option></select></div>
+    <div class="grid" id="editions-grid"></div>
+    <div class="show-more"><button class="btn" id="toggle-editions" type="button" aria-expanded="false">Show more bases</button></div>
+  </div>
+</section>
+<section class="section downloads" id="telechargements">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Downloads</h2><p>Find RWP Linux installation images here once they are released. ARM64 images for Raspberry Pi may be offered in IMG format.</p></div></div>
+    <div class="filterbar"><select id="release-base" aria-label="Distribution"><option value="all">All editions</option></select><select id="release-arch" aria-label="Architecture"><option value="all">All architectures</option><option value="x86_64">x86_64 (PC)</option><option value="arm64">ARM64 (ARM / Raspberry Pi)</option><option value="other">Other</option></select></div>
+    <div id="release-list" class="download-panel" aria-live="polite"></div>
+    <p class="download-hint">Before flashing an image, check its architecture, device compatibility, and SHA-256 checksum if provided. Flashing erases the selected storage device.</p>
+  </div>
+</section>
+<section class="section" id="projet">
+  <div class="wrap">
+    <div class="section-head"><div><h2>One project, many paths.</h2><p>RWP Linux aims to build a consistent experience across different distributions, starting with KDE Plasma.</p></div></div>
+    <div class="architecture">
+      <article class="story"><h3>RWP Convert</h3><p>A proposed tool for adding the RWP experience to an existing Linux installation, without reinstalling the entire system. Each distribution family will need its own integration.</p></article>
+      <div class="codebox"><header><span>Example future command</span><span>APT</span></header><code><span class="comment"># Not available yet</span><br>sudo apt install rwp-convert<br>sudo rwp-convert</code><span class="tag">APT repository is planned</span></div>
+    </div>
+    <div class="wallpaper-note"><div><h3>RWP Linux 1 wallpaper</h3><p>The mountain is the official wallpaper for the RWP Linux 1 series.</p></div></div>
+    <div class="roadmap">
+      <article><div class="step">Prototype</div><h3>Debian + Plasma</h3><p>First desktop prototype in a virtual machine.</p></article>
+      <article><div class="step">Prototype</div><h3>Ubuntu ARM64</h3><p>KDE Plasma tested on a Raspberry Pi 5.</p></article>
+      <article><div class="step">Planned</div><h3>RWP identity</h3><p>Theme, applications, and login screen.</p></article>
+      <article><div class="step">Planned</div><h3>Images &amp; packages</h3><p>ISO and IMG files, plus package repositories for public releases.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><a class="wordmark" href="#accueil"><span class="mark">R</span><span>RWP Linux</span></a><small>Independent project by Raffy.</small></div><div class="footer-links"><a href="#editions">Editions</a><a href="#telechargements">Downloads</a><button type="button" class="editor-link" id="open-editor">Release editor</button></div></div></footer>
+
+<dialog id="editor" aria-labelledby="editor-title">
+  <div class="dialog-head"><h2 id="editor-title">Publish an image</h2><button class="close" id="close-editor" aria-label="Close" type="button">×</button></div>
+  <p class="dialog-copy">This tool only changes your local preview. After adding your links, export the updated HTML file and replace the file on your hosting service. No account or management server is required.</p>
+  <form id="release-form">
+    <div class="form-grid">
+      <div class="field"><label for="edit-base">Edition base</label><select id="edit-base" required></select></div>
+      <div class="field"><label for="edit-version">Version</label><input id="edit-version" placeholder="0.1 Alpha" maxlength="60" required></div>
+      <div class="field"><label for="edit-arch">Architecture</label><select id="edit-arch"><option value="x86_64">x86_64</option><option value="arm64">ARM64</option><option value="other">Other</option></select></div>
+      <div class="field"><label for="edit-format">Format</label><select id="edit-format"><option>ISO</option><option>IMG</option><option>IMG.XZ</option><option>ZIP</option><option>OTHER</option></select></div>
+      <div class="field wide"><label for="edit-url">Download URL (HTTPS recommended)</label><input id="edit-url" type="url" required placeholder="https://your-host/edition.iso"></div>
+      <div class="field"><label for="edit-date">Release date (optional)</label><input id="edit-date" type="date"></div>
+      <div class="field"><label for="edit-size">File size (optional)</label><input id="edit-size" placeholder="2.4 GB" maxlength="35"></div>
+      <div class="field wide"><label for="edit-sha">SHA-256 (optional, 64 hexadecimal characters)</label><input id="edit-sha" maxlength="64" pattern="[0-9a-fA-F]{64}" placeholder="Checksum"></div>
+    </div>
+    <div class="editor-actions"><button class="btn primary" type="submit" id="save-release">Add release</button><button class="btn hidden" type="button" id="cancel-edit">Cancel edit</button></div>
+    <div class="alert" id="editor-message" role="status"></div>
+  </form>
+  <div class="editor-list" id="editor-list"></div>
+  <div class="editor-actions"><button class="btn primary" id="export-site" type="button">Export updated HTML</button></div>
+</dialog>
+
+<!-- Published release catalog. To edit it, use the release editor above
+     then host the exported file. You may also edit this JSON directly.
+     Example: {"base":"debian","version":"0.1","arch":"x86_64","format":"ISO","url":"https://your-site/rwp.iso","date":"","size":"","sha":""}
+     No links are added until a real image has been provided. -->
+<script type="application/json" id="release-data">[]</script>
+<script>
+"use strict";
+const editions=[
+{id:"debian",name:"Debian",family:"debian",initial:"De",color:"#f78fae",pkg:"apt · .deb",state:"prototype",description:"A stable, community-driven base. The first RWP Linux prototype was built in a virtual machine.",main:true},
+{id:"ubuntu",name:"Ubuntu",family:"debian",initial:"Ub",color:"#ffae83",pkg:"apt · .deb",state:"prototype",description:"A familiar desktop base. The KDE Plasma prototype was tested on a Raspberry Pi 5.",main:true},
+{id:"fedora",name:"Fedora",family:"rpm",initial:"Fe",color:"#9bbdff",pkg:"dnf · .rpm",state:"planned",description:"A base focused on newer Linux technologies.",main:true},
+{id:"arch",name:"Arch Linux",family:"arch",initial:"Ar",color:"#81cced",pkg:"pacman",state:"planned",description:"A flexible, minimalist, rolling-release base.",main:true},
+{id:"opensuse",name:"openSUSE",family:"rpm",initial:"Su",color:"#a6db8b",pkg:"zypper · .rpm",state:"planned",description:"The SUSE family, with different release models.",main:true},
+{id:"gentoo",name:"Gentoo",family:"independent",initial:"Ge",color:"#bcaaf1",pkg:"emerge · Portage",state:"planned",description:"A highly customizable base with source compilation options.",main:true},
+{id:"alpine",name:"Alpine Linux",family:"independent",initial:"Al",color:"#9cbdeb",pkg:"apk",state:"planned",description:"A lightweight, minimal base; desktop integration needs investigation.",main:true},
+{id:"nixos",name:"NixOS",family:"independent",initial:"Ni",color:"#8ed5ff",pkg:"nix",state:"planned",description:"A declarative approach for reproducible configurations.",main:true},
+{id:"slackware",name:"Slackware",family:"independent",initial:"Sl",color:"#b3c0d0",pkg:"pkgtools",state:"planned",description:"A long-established distribution with traditional system management.",main:true},
+{id:"void",name:"Void Linux",family:"independent",initial:"Vo",color:"#a1d6b1",pkg:"xbps",state:"planned",description:"An independent distribution with its own package tools.",main:true},
+{id:"raspios",name:"Raspberry Pi OS",family:"debian",initial:"Pi",color:"#f1a3be",pkg:"apt · .deb",state:"planned",description:"A Debian base tailored to Raspberry Pi hardware.",main:false},
+{id:"mint",name:"Linux Mint",family:"debian",initial:"Mi",color:"#a3d8a1",pkg:"apt · .deb",state:"planned",description:"A desktop distribution based on Ubuntu, or Debian for LMDE.",main:false},
+{id:"pop",name:"Pop!_OS",family:"debian",initial:"Po",color:"#95d8df",pkg:"apt · .deb",state:"planned",description:"A desktop base derived from Ubuntu.",main:false},
+{id:"kali",name:"Kali Linux",family:"debian",initial:"Ka",color:"#80aaff",pkg:"apt · .deb",state:"planned",description:"A specialized Debian distribution; suitability for RWP needs investigation.",main:false},
+{id:"zorin",name:"Zorin OS",family:"debian",initial:"Zo",color:"#a3c8ff",pkg:"apt · .deb",state:"planned",description:"Another desktop base derived from Ubuntu.",main:false},
+{id:"elementary",name:"elementary OS",family:"debian",initial:"El",color:"#a1b6ff",pkg:"apt · .deb",state:"planned",description:"A desktop distribution based on Ubuntu.",main:false},
+{id:"manjaro",name:"Manjaro",family:"arch",initial:"Ma",color:"#79d4a0",pkg:"pacman",state:"planned",description:"A desktop distribution based on Arch Linux.",main:false},
+{id:"endeavour",name:"EndeavourOS",family:"arch",initial:"En",color:"#cca1f7",pkg:"pacman",state:"planned",description:"A desktop-focused distribution based on Arch Linux.",main:false},
+{id:"steamos",name:"SteamOS 3",family:"arch",initial:"St",color:"#a5c6e8",pkg:"pacman",state:"planned",description:"An Arch base focused on gaming; adaptation is uncertain.",main:false},
+{id:"rhel",name:"Red Hat Enterprise Linux",family:"rpm",initial:"RH",color:"#fa9797",pkg:"dnf · .rpm",state:"planned",description:"An enterprise distribution; access, licensing and compatibility need investigation.",main:false},
+{id:"rocky",name:"Rocky Linux",family:"rpm",initial:"Ro",color:"#97ddd1",pkg:"dnf · .rpm",state:"planned",description:"A distribution compatible with the RHEL ecosystem.",main:false},
+{id:"alma",name:"AlmaLinux",family:"rpm",initial:"Am",color:"#a6c5ed",pkg:"dnf · .rpm",state:"planned",description:"Another base in the RHEL ecosystem.",main:false}
+];
+const $=id=>document.getElementById(id);
+function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;}
+const safeURL=x=>{try{const u=new URL(String(x));return ["https:","http:"].includes(u.protocol)?u.href:null;}catch{return null;}};
+const nameOf=id=>editions.find(e=>e.id===id)?.name||id;
+let releases=[];try{const stored=JSON.parse($("release-data").textContent);if(Array.isArray(stored))releases=stored.filter(r=>editions.some(e=>e.id===r.base)&&safeURL(r.url));}catch(e){console.warn("Invalid release catalog",e);}
+let expanded=false,editing=-1;
+function addOptions(select){editions.forEach(e=>{let o=el("option","",e.name);o.value=e.id;select.append(o);});}
+addOptions($("release-base"));addOptions($("edit-base"));
+function renderEditions(){
+ const term=$("edition-search").value.trim().toLowerCase(),family=$("edition-family").value;
+ const filtering=term||family!=="all",list=editions.filter(e=>(expanded||filtering||e.main)&&(family==="all"||e.family===family)&&(!term||[e.name,e.pkg,e.description].join(" ").toLowerCase().includes(term)));
+ const grid=$("editions-grid");grid.replaceChildren();
+ for(const e of list){
+  const card=el("article","edition");const top=el("div","edition-top"),mark=el("span","edition-mark",e.initial);mark.style.setProperty("--color",e.color);top.append(mark);
+  const hasRelease=releases.some(r=>r.base===e.id);top.append(el("span","tag "+(hasRelease?"available":e.state==="prototype"?"prototype":""),hasRelease?"Available":e.state==="prototype"?"Prototype":"Under consideration"));
+  const textBox=el("div");textBox.append(el("h3","","RWP "+e.name));const bottom=el("div","edition-bottom");bottom.append(el("span","package",e.pkg));
+  const b=el("button","linkbtn",hasRelease?"Download":"View images");b.type="button";b.addEventListener("click",()=>{$("release-base").value=e.id;$("release-arch").value="all";renderReleases();$("telechargements").scrollIntoView();});bottom.append(b);
+  card.append(top,textBox,el("p","",e.description),bottom);grid.append(card);
+ }
+ if(!list.length){const p=el("p","section-copy","No distributions match this search.");grid.append(p);}
+ $("toggle-editions").classList.toggle("hidden",!!filtering);$("toggle-editions").setAttribute("aria-expanded",String(expanded));$("toggle-editions").textContent=expanded?"Show fewer bases":"Show more bases";
+}
+function renderReleases(){
+ const base=$("release-base").value,arch=$("release-arch").value;
+ const rows=releases.filter(r=>(base==="all"||r.base===base)&&(arch==="all"||r.arch===arch));const list=$("release-list");list.replaceChildren();
+ if(!rows.length){const empty=el("div","empty");const disc=el("div","disc","↓");disc.setAttribute("aria-hidden","true");empty.append(disc,el("h3","",base==="all"&&arch==="all"?"No images published yet":"No images available for this selection"),el("p","","The catalog will be updated once RWP images have been built and tested."));list.append(empty);return;}
+ for(const r of rows){
+   const row=el("article","release"),title=el("div");title.append(el("h3","","RWP "+nameOf(r.base)),el("p","",r.version+(r.date?" · "+r.date:"")));
+   const platform=el("div","release-meta");platform.append(el("small","","Architecture"),el("strong","",r.arch==="arm64"?"ARM64":r.arch==="x86_64"?"x86_64":"Other"));
+   const format=el("div","release-meta");format.append(el("small","","Image"),el("strong","",r.format+(r.size?" · "+r.size:"")));
+   const actions=el("div","release-actions"),link=el("a","btn primary","Download");link.href=safeURL(r.url);link.rel="noopener noreferrer";link.target="_blank";actions.append(link);
+   if(r.sha){const b=el("button","hash-btn","Copy SHA-256");b.type="button";b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(r.sha);b.textContent="SHA-256 copied";}catch{window.prompt("SHA-256",r.sha);}});actions.append(b);}
+   row.append(title,platform,format,actions);list.append(row);
+ }
+}
+$("edition-search").addEventListener("input",renderEditions);$("edition-family").addEventListener("change",renderEditions);
+$("toggle-editions").addEventListener("click",()=>{expanded=!expanded;renderEditions();});
+$("release-base").addEventListener("change",renderReleases);$("release-arch").addEventListener("change",renderReleases);
+function resetForm(){editing=-1;$("release-form").reset();$("save-release").textContent="Add release";$("cancel-edit").classList.add("hidden");}
+function editRow(index){const r=releases[index];if(!r)return;editing=index;for(const [field,key] of [["base","base"],["version","version"],["arch","arch"],["format","format"],["url","url"],["date","date"],["size","size"],["sha","sha"]])$("edit-"+field).value=r[key]||"";$("save-release").textContent="Save changes";$("cancel-edit").classList.remove("hidden");$("edit-version").focus();}
+function renderEditor(){const list=$("editor-list");list.replaceChildren(el("h3","","Releases in this preview"));if(!releases.length){list.append(el("p","dialog-copy","No releases added."));return;}
+ releases.forEach((r,i)=>{const row=el("div","editor-row"),info=el("div");info.append(el("strong","",nameOf(r.base)+" · "+r.version+" · "+r.arch),el("p","",r.url));const actions=el("div");actions.style.display="flex";actions.style.gap="6px";const edit=el("button","btn small","Edit");edit.type="button";edit.addEventListener("click",()=>editRow(i));const remove=el("button","btn small","Delete");remove.type="button";remove.addEventListener("click",()=>{if(confirm("Remove this release from the preview?")){releases.splice(i,1);resetForm();sync();$("editor-message").textContent="Release removed from the preview. Export the file to publish this change.";}});actions.append(edit,remove);row.append(info,actions);list.append(row);});
+}
+function sync(){$("release-data").textContent=JSON.stringify(releases,null,2).replace(/</g,"\\u003c");renderEditions();renderReleases();renderEditor();}
+$("open-editor").addEventListener("click",()=>{renderEditor();$("editor").showModal();});$("close-editor").addEventListener("click",()=>$("editor").close());
+$("cancel-edit").addEventListener("click",resetForm);
+$("release-form").addEventListener("submit",e=>{e.preventDefault();const url=safeURL($("edit-url").value);if(!url){$("editor-message").textContent="Enter a valid HTTP or HTTPS URL.";return;}const r={base:$("edit-base").value,version:$("edit-version").value.trim(),arch:$("edit-arch").value,format:$("edit-format").value,url,date:$("edit-date").value,size:$("edit-size").value.trim(),sha:$("edit-sha").value.trim().toLowerCase()};if(!r.version){$("editor-message").textContent="Enter a version.";return;}if(editing>=0)releases[editing]=r;else releases.unshift(r);resetForm();sync();$("editor-message").textContent="Release added to the preview. Export and replace your HTML file to make it visible to visitors.";});
+$("export-site").addEventListener("click",()=>{
+ sync();
+ const clone=document.documentElement.cloneNode(true);clone.querySelector("#editor").removeAttribute("open");
+ for(const id of ["editions-grid","release-list","editor-list"])clone.querySelector("#"+id).replaceChildren();
+ for(const id of ["release-base","edit-base"]){const select=clone.querySelector("#"+id);for(const option of Array.from(select.options))if(option.value!=="all")option.remove();}
+ clone.querySelector("#edition-search").removeAttribute("value");clone.querySelector("#editor-message").textContent="";
+ const blob=new Blob(["<!doctype html>\n",clone.outerHTML],{type:"text/html;charset=utf-8"});const a=document.createElement("a");const url=URL.createObjectURL(blob);a.href=url;a.download="index.html";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+ $("editor-message").textContent="File exported. Host the downloaded index.html file to publish your catalog.";
+});
+renderEditions();renderReleases();
+</script>
+</body>
+</html>
